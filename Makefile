@@ -3,8 +3,8 @@ ifeq ($(strip $(PSL1GHT)),)
 $(error "Please set PSL1GHT in your environment. export PSL1GHT=<path>")
 endif
 
-TITLE		:=	PS3Sweeper+
-APPID		:=	MINESWEEP
+TITLE		:=	PS3Sweeper+ More Episodes
+APPID		:=	MOREEPSSWEEP
 CONTENTID	:=	HP0031-$(APPID)_00-0000000000000000
 
 SFOXML		:=	param/sfo.xml
